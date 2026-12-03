@@ -11,7 +11,7 @@
    - 优先安装到 `~/.doubao/skills/psychology-foundation-tutor/`；
    - 若该目录约定不存在，则放到用户当前工作目录下的 `skills/psychology-foundation-tutor/`，并明确告知最终绝对路径。
 3. **脚本化安装（可选）**：Windows/PowerShell 下可运行仓库根目录的 `install.ps1`。
-4. **验证部署**：列出 `SKILL.md` 及 `references/` 下的 5 个 md 文件；读取 `SKILL.md` 的 YAML frontmatter，输出其中的 `name` 与 `description`，即视为部署完成。
+4. **验证部署**：列出 `SKILL.md` 及 `references/` 下的 6 个 md 文件；读取 `SKILL.md` 的 YAML frontmatter，输出其中的 `name` 与 `description`，即视为部署完成。
 5. **报告结果**：向用户说明最终安装路径、文件清单，并确认已可开始服务。
 
 ## 2. 如果你是来「使用」这个 Skill 回答问题
@@ -23,6 +23,7 @@
   - `theories.md` — 理论、代表人物、经典实验
   - `study_methods.md` — 复习/记忆/学习方法
   - `page_index.md` — 教材页码索引（回答「第几页」时优先查它）
+  - `full_text.md` — 教材全文 OCR（按【第N页】分页；回答「第X页讲了什么」时按页检索，勿全文载入）
 - 教材完整原文（含页码与全部案例）在用户本地文件 `心理学基础（第2版）_全文OCR.md`；如需逐字引用或查页码，提示用户查阅该文件，**不要凭空编造引文或页码**。
 
 ## 3. 边界
