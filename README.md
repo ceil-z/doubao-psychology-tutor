@@ -9,6 +9,7 @@
 - 🗂️ **章节导航**：13 章普通心理学内容快速定位。
 - 📝 **复习辅导**：名词解释卡、简答要点、论述框架、自测题与答案。
 - 🎯 **举例贯穿**：狼孩、伤仲永、布洛卡区、皮格马利翁效应、耶克斯-多德森定律等教材经典案例。
+- 📑 **页码查证**：回答「XX 在第几页」，给出精确页码与所在章节。
 
 ## 🚀 快速安装（复制整段发给豆包即可）
 
@@ -22,6 +23,7 @@
 3. https://raw.githubusercontent.com/ceil-z/doubao-psychology-tutor/main/psychology-foundation-tutor/references/key_concepts.md
 4. https://raw.githubusercontent.com/ceil-z/doubao-psychology-tutor/main/psychology-foundation-tutor/references/theories.md
 5. https://raw.githubusercontent.com/ceil-z/doubao-psychology-tutor/main/psychology-foundation-tutor/references/study_methods.md
+6. https://raw.githubusercontent.com/ceil-z/doubao-psychology-tutor/main/psychology-foundation-tutor/references/page_index.md
 
 加载完成后回复“已就绪，请开始提问”，之后严格按该 Skill 的规范回答普通心理学相关问题。
 ```
@@ -43,7 +45,8 @@ doubao-psychology-tutor/
         ├── chapter_overview.md   # 13 章大纲与核心知识点
         ├── key_concepts.md       # 核心概念词条（含易混辨析）
         ├── theories.md           # 主要理论、代表人物、经典实验索引
-        └── study_methods.md      # 研究方法、记忆策略、复习指南与自测
+        ├── study_methods.md      # 研究方法、记忆策略、复习指南与自测
+        └── page_index.md         # 教材页码索引（章节定位 + 知识点查页）
 ```
 
 ## 如何安装到豆包
