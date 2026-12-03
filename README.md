@@ -10,16 +10,40 @@
 - 📝 **复习辅导**：名词解释卡、简答要点、论述框架、自测题与答案。
 - 🎯 **举例贯穿**：狼孩、伤仲永、布洛卡区、皮格马利翁效应、耶克斯-多德森定律等教材经典案例。
 
+## 🚀 快速安装（复制整段发给豆包即可）
+
+```
+请加载并启用这个豆包 Skill《心理学基础（第2版）课程助教》。
+
+请联网依次读取以下 5 个文件，把其中的角色设定、章节大纲、核心概念、主要理论、研究方法与复习指南完整内化为你的行为规范：
+
+1. https://raw.githubusercontent.com/ceil-z/doubao-psychology-tutor/main/psychology-foundation-tutor/SKILL.md
+2. https://raw.githubusercontent.com/ceil-z/doubao-psychology-tutor/main/psychology-foundation-tutor/references/chapter_overview.md
+3. https://raw.githubusercontent.com/ceil-z/doubao-psychology-tutor/main/psychology-foundation-tutor/references/key_concepts.md
+4. https://raw.githubusercontent.com/ceil-z/doubao-psychology-tutor/main/psychology-foundation-tutor/references/theories.md
+5. https://raw.githubusercontent.com/ceil-z/doubao-psychology-tutor/main/psychology-foundation-tutor/references/study_methods.md
+
+加载完成后回复“已就绪，请开始提问”，之后严格按该 Skill 的规范回答普通心理学相关问题。
+```
+
+更多方式（本地部署、脚本一键安装、一句话触发）见 [部署.md](./部署.md)。
+
 ## 目录结构
 
 ```
-psychology-foundation-tutor/
-├── SKILL.md                      # Skill 定义（frontmatter + 行为规范）
-└── references/
-    ├── chapter_overview.md       # 13 章大纲与核心知识点
-    ├── key_concepts.md           # 核心概念词条（含易混辨析）
-    ├── theories.md               # 主要理论、代表人物、经典实验索引
-    └── study_methods.md          # 研究方法、记忆策略、复习指南与自测
+doubao-psychology-tutor/
+├── README.md
+├── 部署.md                       # 安装说明 + 复制即用的提示词
+├── AGENTS.md                     # 面向 AI 助手的仓库/部署说明
+├── install.ps1                   # Windows 一键安装脚本
+├── LICENSE
+└── psychology-foundation-tutor/  # ← 豆包要导入的 Skill 文件夹
+    ├── SKILL.md                  # Skill 定义（frontmatter + 行为规范）
+    └── references/
+        ├── chapter_overview.md   # 13 章大纲与核心知识点
+        ├── key_concepts.md       # 核心概念词条（含易混辨析）
+        ├── theories.md           # 主要理论、代表人物、经典实验索引
+        └── study_methods.md      # 研究方法、记忆策略、复习指南与自测
 ```
 
 ## 如何安装到豆包
